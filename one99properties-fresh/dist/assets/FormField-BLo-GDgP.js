@@ -1,0 +1,1 @@
+import{j as l}from"./index-rzjJM23x.js";function r({label:a,error:s,children:n,hint:e}){return l.jsxs("label",{className:"field",children:[l.jsx("span",{className:"field-label",children:a}),n,e?l.jsx("span",{className:"field-hint",children:e}):null,s?l.jsx("span",{className:"field-error",children:s}):null]})}export{r as F};

@@ -1,0 +1,1 @@
+import{j as r}from"./index-rzjJM23x.js";function n({title:e,value:s,detail:t,tone:c="default"}){return r.jsxs("article",{className:`metric-card metric-${c}`,children:[r.jsx("p",{children:e}),r.jsx("strong",{children:s}),r.jsx("span",{children:t})]})}export{n as M};

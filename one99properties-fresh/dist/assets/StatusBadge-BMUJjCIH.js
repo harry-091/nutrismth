@@ -1,0 +1,1 @@
+import{j as a,l as s}from"./index-rzjJM23x.js";const d={new:"badge-neutral",in_progress:"badge-info",follow_up:"badge-warning",converted:"badge-success",dropped:"badge-danger",hot_lead:"badge-hot",booked:"badge-booked"};function n({status:e}){return a.jsx("span",{className:`badge ${d[e]||"badge-neutral"}`,children:s(e)})}export{n as S};

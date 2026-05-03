@@ -1,0 +1,1 @@
+import{j as s}from"./index-rzjJM23x.js";function n({title:t,description:e,action:r}){return s.jsxs("div",{className:"empty-state",children:[s.jsxs("div",{children:[s.jsx("h3",{children:t}),s.jsx("p",{children:e})]}),r]})}export{n as E};

@@ -1,0 +1,1 @@
+import{d as n}from"./index-rzjJM23x.js";async function s(e){const{data:t,error:a}=await n.from("appointments").insert({...e,status:"new"}).select().single();if(a)throw a;return t}async function o(){const{data:e,error:t}=await n.from("appointments").select("*").order("created_at",{ascending:!1});if(t)throw t;return e||[]}export{s as c,o as g};

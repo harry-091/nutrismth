@@ -1,0 +1,13 @@
+export { default as LandingPage } from './public/LandingPage.jsx';
+export { default as LoginPage } from './public/LoginPage.jsx';
+export { default as PropertiesPage } from './public/PropertiesPage.jsx';
+export { default as PropertyDetailPage } from './public/PropertyDetailPage.jsx';
+export { default as ListPropertyPage } from './public/ListPropertyPage.jsx';
+export { default as BookAppointmentPage } from './public/BookAppointmentPage.jsx';
+export { default as DashboardPage } from './dashboard/DashboardPage.jsx';
+export { default as LeadsPage } from './dashboard/LeadsPage.jsx';
+export { default as LeadDetailPage } from './dashboard/LeadDetailPage.jsx';
+export { default as AppointmentsPage } from './dashboard/AppointmentsPage.jsx';
+export { default as ReportsPage } from './dashboard/ReportsPage.jsx';
+export { default as UsersPage } from './dashboard/UsersPage.jsx';
+export { default as AccessMatrixPage } from './dashboard/AccessMatrixPage.jsx';
